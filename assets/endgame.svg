@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 1000">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#11131b"/><stop offset=".58" stop-color="#542d32"/><stop offset="1" stop-color="#d08555"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#f6c784" stop-opacity=".85"/><stop offset="1" stop-color="#ef9a59" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="700" height="1000" fill="url(#sky)"/>
+  <circle cx="365" cy="480" r="290" fill="url(#glow)"/>
+  <circle cx="365" cy="480" r="125" fill="#edb879" opacity=".48"/>
+  <path d="M0 690l140-95 110 57 115-130 110 110 100-76 125 86v358H0z" fill="#27242a"/>
+  <path d="M0 795l170-87 140 86 110-88 130 77 150-75v292H0z" fill="#17191e"/>
+  <g fill="#13151a">
+    <circle cx="145" cy="680" r="17"/><path d="M128 700h34l24 129h-24l-17-76-17 76h-24z"/>
+    <circle cx="356" cy="647" r="20"/><path d="M336 670h40l28 165h-29l-19-96-19 96h-29z"/>
+    <circle cx="560" cy="693" r="16"/><path d="M544 712h32l22 120h-22l-16-70-16 70h-22z"/>
+  </g>
+  <text x="350" y="130" text-anchor="middle" fill="#f3e7d4" font-family="Georgia,serif" font-size="24" letter-spacing="5">CINEVAULT FEATURE PRESENTATION</text>
+  <text x="350" y="225" text-anchor="middle" fill="#f7eee2" font-family="Georgia,serif" font-size="56" letter-spacing="4">AVENGERS</text>
+  <text x="350" y="280" text-anchor="middle" fill="#f0c98e" font-family="Georgia,serif" font-size="32" letter-spacing="12">ENDGAME</text>
+</svg>

@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CINEVAULT — Avengers: Endgame</title>
+    <meta name="description" content="A curated movie streaming experience." />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="#" aria-label="Cinevault home">
+        <span class="brand-mark"></span>
+        <span>CINEVAULT</span>
+      </a>
+      <div class="nav-links">
+        <a class="active" href="#">Discover</a>
+        <a href="#browse">Movies</a>
+        <a href="#browse">Series</a>
+        <a href="#browse">My List</a>
+      </div>
+      <div class="nav-actions">
+        <button class="icon-button" id="searchToggle" aria-label="Search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4 4"></path></svg>
+        </button>
+        <button class="icon-button" aria-label="Notifications">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"></path><path d="M10 21h4"></path></svg>
+        </button>
+        <button class="avatar" aria-label="Open profile">EL</button>
+      </div>
+    </nav>
+
+    <main>
+      <section class="hero" id="hero">
+        <div class="hero-backdrop"></div>
+        <div class="hero-content">
+          <p class="eyebrow"><span></span> FEATURED FILM</p>
+          <h1>Avengers:<br /><em>Endgame</em></h1>
+          <div class="meta">
+            <span class="match">99% Match</span>
+            <span>2019</span>
+            <span>3h 1m</span>
+            <span class="rating">PG-13</span>
+          </div>
+          <p class="synopsis">The Avengers unite for one final mission to reverse Thanos' devastating actions.</p>
+          <div class="hero-actions">
+            <button class="primary-button" id="playButton">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l14-8z"></path></svg>
+              Play
+            </button>
+            <button class="secondary-button" id="listButton">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>
+              <span>My List</span>
+            </button>
+            <button class="round-button" aria-label="More information">i</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="catalog" id="browse">
+        <div class="catalog-head">
+          <div>
+            <p class="section-kicker">YOUR FEATURED MOVIE</p>
+            <h2>Now Showing</h2>
+          </div>
+        </div>
+        <div class="movie-row" id="movieRow">
+          <article class="movie-card" data-title="Avengers: Endgame">
+            <div class="poster poster-endgame">
+              <span class="rank">01</span>
+              <span class="badge">Featured</span>
+              <button class="card-play" aria-label="Play Avengers: Endgame">
+                <svg viewBox="0 0 24 24"><path d="M7 4v16l14-8z"></path></svg>
+              </button>
+            </div>
+            <h3>Avengers: Endgame</h3>
+            <p><span class="match">99% Match</span><span>Action · Sci-Fi</span></p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <div class="search-overlay" id="searchOverlay" aria-hidden="true">
+      <div class="search-box">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4 4"></path></svg>
+        <input id="searchInput" type="search" placeholder="Search movies and series" aria-label="Search movies and series" />
+        <button id="closeSearch" aria-label="Close search">Esc</button>
+      </div>
+      <p id="searchStatus">Start typing to discover</p>
+    </div>
+
+    <div class="toast" id="toast" role="status">Added to My List</div>
+    <script src="script.js"></script>
+  </body>
+</html>
